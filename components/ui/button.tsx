@@ -9,15 +9,15 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary text-primary-foreground hover:bg-primary/90",
+        default: "bg-[oklch(0.75_0.12_150)] text-white hover:bg-[oklch(0.5_0.18_240)] active:bg-[oklch(0.65_0.18_50)] focus:bg-[oklch(0.65_0.18_50)]",
         destructive:
           "bg-destructive text-white hover:bg-destructive/90 focus-visible:ring-destructive/20 dark:focus-visible:ring-destructive/40 dark:bg-destructive/60",
         outline:
-          "border bg-background shadow-xs hover:bg-accent hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50",
+          "border bg-background shadow-xs hover:bg-[oklch(0.5_0.18_240)] hover:text-white active:bg-[oklch(0.65_0.18_50)] active:text-white dark:bg-input/30 dark:border-input",
         secondary:
-          "bg-secondary text-secondary-foreground hover:bg-secondary/80",
+          "bg-secondary text-secondary-foreground hover:bg-[oklch(0.5_0.18_240)] hover:text-white active:bg-[oklch(0.65_0.18_50)] active:text-white",
         ghost:
-          "hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50",
+          "hover:bg-[oklch(0.5_0.18_240)] hover:text-white active:bg-[oklch(0.65_0.18_50)] active:text-white dark:hover:bg-[oklch(0.5_0.18_240)]",
         link: "text-primary underline-offset-4 hover:underline",
       },
       size: {
